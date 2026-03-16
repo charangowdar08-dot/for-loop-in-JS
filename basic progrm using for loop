@@ -1,0 +1,60 @@
+// for (let i = 100; i >= 1; i--) {
+//     console.log(i)
+// }
+//wap to print a num from 50-25
+//wap to print a number which is multiple of 5 which ranges from 100 to zero without using if cond
+//wap to print a number which is multiple of 10 which ranges from 100 to zero without using if cond
+//wap to print a number which is div  by 3 which ranges from 100 to zero without using if cond
+// wap to print a number which is div by 10 which ranges from a to b and sum of this num a and b given by user
+////wap to print a number factorial of a given number
+// wap to print the sum of factorial of given no
+//wap tp a numb which is divisible by 3 range from 100 to 0 and find a sum of even numbers
+//wap to give the sum of user input
+
+//wap to print a num from 50-25
+// for (let i = 50; i >= 25; i--) {
+//     console.log(i)
+// }
+
+//wap to print a number which is multiple of 5 which ranges from 100 to zero without using if cond
+
+// for (let i = 100; i >= 0; i -= 5) {
+//     console.log(i);
+// }
+//wap to print a number which is multiple of 10 which ranges from 100 to zero without using if cond
+// for (let i = 100; i >= 0; i -= 10) {
+//     console.log(i);
+// }
+//wap to print a number which is div  by 3 which ranges from 100 to zero without using if cond
+// for (let i = 99; i >= 0; i -= 3) {
+//     console.log(i);
+// }
+//wap to print a number which is div by 10 which ranges from a to b and sum of this num a and b given by user
+// let a = Number(prompt("Enter a"));
+// let b = Number(prompt("Enter b"));
+
+// if (isNaN(a) || isNaN(b) || a < b) {
+//     alert("provide proper input")
+// } else {
+//     for (let i = a; i >= b; i--) {
+//         console.log(i)
+//     }
+
+// }
+////wap to print a number factorial of a given number
+// let a = Number(prompt("enter no:"))
+// let fact = 1
+// for (let i = a; i >= 1; i--) {
+//     fact *= i
+
+// }
+// console.log(fact)
+//wap to give the sum of user input
+let num = Number(prompt("Enter a number"));
+let sum = 0;
+
+for (; num > 0; num = Math.floor(num / 10)) {
+    sum = sum + (num % 10);
+}
+
+console.log("Sum of digits =", sum); 
